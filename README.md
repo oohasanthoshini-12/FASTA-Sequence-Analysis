@@ -1,45 +1,31 @@
-FASTA Sequence Analysis
+# DNA FASTA Sequence Analysis
 
-Project Description
+## Project Description
+A Python-based bioinformatics project that analyzes
+DNA sequences from FASTA files.
 
-This project is designed to read and analyze DNA sequences from a FASTA file using Python and Biopython.
-
-Objectives
-
-- Read and parse FASTA files using Biopython.
-- Calculate sequence length.
-- Calculate GC content.
-- Report nucleotide composition (A, T, G and C).
-- Generate a CSV file containing sequence analysis results.
-
-Tools and Technologies
-
-- Python 3
+## Technologies Used
+- Python
 - Biopython
-- Google Colab
+- Matplotlib
+- CSV
 
-Input
+## Features
+1. FASTA file reading
+2. DNA sequence length calculation
+3. Nucleotide counting (A, T, G, C)
+4. GC content calculation
+5. DNA validity checking
+6. CSV report generation
+7. GC content bar chart
+8. Nucleotide composition pie chart
 
-A public DNA sequence in FASTA format.
+## Output Files
+- fasta_report.csv
+- gc_content_chart.png
+- nucleotide_composition.png
 
-Output
+## Execution
+Run the pipeline using:
 
-A CSV file containing sequence length, GC content and nucleotide composition.
-
-How to Run
-
-1. Install Biopython:
-   "pip install biopython"
-2. Run the Python script:
-   "python fasta_analyzer.py"
-3. Provide a FASTA file as input.
-
-Repository Contents
-
-- Python analysis script
-- FASTA input sequence
-- CSV analysis results
-
-Author
-
-Bioinformatics and Data Science Student
+./run_pipeline.sh
