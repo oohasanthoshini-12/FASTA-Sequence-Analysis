@@ -1,44 +1,31 @@
-FASTA Sequence Analysis and Gene Ontology Annotation Using Python
+# DNA FASTA Sequence Analysis
 
-Project Description
+## Project Description
+A Python-based bioinformatics project that analyzes
+DNA sequences from FASTA files.
 
-A Python-based bioinformatics project that analyzes DNA sequences from FASTA files and documents Gene Ontology (GO) annotations.
-
-Technologies Used
-
+## Technologies Used
 - Python
 - Biopython
 - Matplotlib
 - CSV
-- Excel
 
-Features
+## Features
+1. FASTA file reading
+2. DNA sequence length calculation
+3. Nucleotide counting (A, T, G, C)
+4. GC content calculation
+5. DNA validity checking
+6. CSV report generation
+7. GC content bar chart
+8. Nucleotide composition pie chart
 
-- FASTA file reading
-- DNA sequence length calculation
-- Nucleotide counting (A, T, G, C)
-- GC content calculation
-- DNA validity checking
-- CSV report generation
-- GC content bar chart
-- Nucleotide composition pie chart
-- Gene Ontology annotations: Biological Process (BP), Molecular Function (MF), and Cellular Component (CC)
+## Output Files
+- fasta_report.csv
+- gc_content_chart.png
+- nucleotide_composition.png
 
-Output Files
-
-- "fasta_report.csv"
-- "gc_content_chart.png"
-- "nucleotide_composition.png"
-- "CAPZA2_GO_Annotations.xlsx"
-
-Execution
-
+## Execution
 Run the pipeline using:
 
 ./run_pipeline.sh
-
-Gene Information
-
-- Gene: CAPZA2
-- Accession ID: NM_001009180.3
-- Organism: Rattus norvegicus
